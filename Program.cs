@@ -1,1 +1,28 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using modul5_103082400039;
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // ===== GENERIC METHOD =====
+        Penjumlahan obj = new Penjumlahan();
+
+        long a = 10;
+        long b = 30;
+        long c = 82;
+
+        long hasil = obj.JumlahTigaAngka(a, b, c);
+
+        Console.WriteLine("Hasil penjumlahan: " + hasil);
+
+        // ===== GENERIC CLASS =====
+        SimpleDataBase<long> db = new SimpleDataBase<long>();
+
+        db.AddNewData(a);
+        db.AddNewData(b);
+        db.AddNewData(c);
+
+        db.PrintAllData();
+    }
+}
